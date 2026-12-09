@@ -7,6 +7,7 @@ decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
+
 //validation
 bool isValid = true;
 string errorMessage = "";
